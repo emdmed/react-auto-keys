@@ -1,0 +1,30 @@
+{
+  "name": "react-auto-keys",
+  "version": "1.0.0",
+  "description": "Automatically assign keys to object arrays when using .map() with JSX components",
+  "type": "module",
+  "main": "src/index.js",
+  "module": "src/index.js",
+  "exports": {
+    ".": {
+      "require": "./src/index.js",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "src"
+  ],
+  "keywords": [
+    "react",
+    "keys",
+    "map",
+    "jsx",
+    "auto-keys",
+    "array"
+  ],
+  "author": "",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=16.8.0"
+  }
+}
